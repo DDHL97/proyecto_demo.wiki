@@ -1,0 +1,2 @@
+Los usuarios del Instituto Mexicano del Seguro Social se quejan de perder mucho tiempo al esperar que se les brinde una consulta en el mismo día en que lo requieren, ya que necesitan hacer filas para esperar su turno, sin embargo los turnos son escasos para la cantidad de gente que requiere una consulta en el mismo día.
+Esto los a llevado a dejar de utilizar el Seguro Social que se les brinda en sus trabajos o escuelas ya que no cuentan con el tiempo suficiente como para estar esperando alcanzar una cita entre muchos pacientes.
